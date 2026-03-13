@@ -1,0 +1,6 @@
+apiVersion: v2
+name: httpbin
+description: Production-ready Helm chart for httpbin on EKS
+type: application
+version: 0.1.0
+appVersion: "latest"
